@@ -158,8 +158,8 @@ physics, trajectory-analysis, sisso, machine-learning, fastapi, react, capillary
 ```text
 项目平台与可复算材料已整理为在线页面和代码仓库。展示页面包含平台功能、示例数据、训练结果截图和使用流程；代码仓库提供本地运行说明、示例 CSV、前端页面和后端训练接口。完整训练需在本地启动 Python 后端，不在网页端上传 API key 或完整原始数据。
 
-平台展示页：https://<用户名>.github.io/<仓库名>/
-代码仓库：https://github.com/<用户名>/<仓库名>
+平台展示页：https://wanqiu-qwq.github.io/physical-law-training-platform/
+代码仓库：https://github.com/wanqiu-qwq/physical-law-training-platform
 ```
 
 ## 版本边界
