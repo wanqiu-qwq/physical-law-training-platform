@@ -1,0 +1,97 @@
+﻿model,split,rank,name,group,formula,interpretation,coefficient,abs_coefficient,intercept
+static_siiso_4,random,1,exp_sqrt_l5p5,ideal_exp_sqrt,exp(-r/5.5)/sqrt(r),large-distance asymptotic of K1,51.63650150257763,51.63650150257763,0.14642168612710169
+static_siiso_4,random,2,cond_x_exp_sqrt_l60p0,ideal_exp_sqrt_condition,c_d35 * exp(-r/60)/sqrt(r),condition-modulated K1 asymptotic branch,10.446255293465429,10.446255293465429,0.14642168612710169
+static_siiso_4,random,3,condition_x_phase,condition,c_d35 * phase,condition-dependent release/window phase,-7.834002397729215,7.834002397729215,0.14642168612710169
+static_siiso_4,random,4,phase,condition,phase,normalized phase inside the stable window,7.444397332407398,7.444397332407398,0.14642168612710169
+direct_physical_siiso_6,random,1,dr_last_speed,memory_distance,-dr_last/dt,one-step distance-derived approach speed,1.1644029475281583,1.1644029475281583,-0.0075585274964915135
+direct_physical_siiso_6,random,2,condition_x_prev_mean,condition_memory,c_d35 * <v_app>_past,condition-dependent memory amplitude,-0.004288764883537688,0.004288764883537688,-0.0075585274964915135
+direct_physical_siiso_6,random,3,prev_speed_lag3,memory_speed,v_app(t-3dt),previous approach speed at lag 3,-0.16335433545285083,0.16335433545285083,-0.0075585274964915135
+direct_physical_siiso_6,random,4,prev_speed_slope,memory_speed,v_app(t-dt)-v_app(t-9dt),recent acceleration/relaxation proxy,-0.027640136639355987,0.027640136639355987,-0.0075585274964915135
+direct_physical_siiso_6,random,5,exp_sqrt_l40p0,ideal_exp_sqrt,exp(-r/40)/sqrt(r),large-distance asymptotic of K1,0.17129919808974942,0.17129919808974942,-0.0075585274964915135
+direct_physical_siiso_6,random,6,condition_x_phase,condition,c_d35 * phase,condition-dependent release/window phase,-0.010733772796932745,0.010733772796932745,-0.0075585274964915135
+direct_physical_siiso_10,random,1,dr_last_speed,memory_distance,-dr_last/dt,one-step distance-derived approach speed,1.1502473554386783,1.1502473554386783,-0.01556735931678745
+direct_physical_siiso_10,random,2,condition_x_prev_mean,condition_memory,c_d35 * <v_app>_past,condition-dependent memory amplitude,0.009995070625744451,0.009995070625744451,-0.01556735931678745
+direct_physical_siiso_10,random,3,prev_speed_lag3,memory_speed,v_app(t-3dt),previous approach speed at lag 3,-0.17000113400611205,0.17000113400611205,-0.01556735931678745
+direct_physical_siiso_10,random,4,prev_speed_slope,memory_speed,v_app(t-dt)-v_app(t-9dt),recent acceleration/relaxation proxy,-0.021351879806038726,0.021351879806038726,-0.01556735931678745
+direct_physical_siiso_10,random,5,exp_sqrt_l40p0,ideal_exp_sqrt,exp(-r/40)/sqrt(r),large-distance asymptotic of K1,0.3706666966368756,0.3706666966368756,-0.01556735931678745
+direct_physical_siiso_10,random,6,condition_x_phase,condition,c_d35 * phase,condition-dependent release/window phase,-0.1404604775859767,0.1404604775859767,-0.01556735931678745
+direct_physical_siiso_10,random,7,phase,condition,phase,normalized phase inside the stable window,0.09111717926356819,0.09111717926356819,-0.01556735931678745
+direct_physical_siiso_10,random,8,prev_speed_std,memory_speed,std(v_app)_past,unsteadiness of recent approach,-0.008712205736375184,0.008712205736375184,-0.01556735931678745
+direct_physical_siiso_10,random,9,k1_l5p5_x_prev_mean,ideal_memory_interaction,K1(r/5.5) * <v_app>_past,state-dependent mobility: K1 law modulated by memory,-0.25095290493061506,0.25095290493061506,-0.01556735931678745
+direct_physical_siiso_10,random,10,phase_x_prev_mean,condition_memory,phase * <v_app>_past,release/window phase modulation of memory,0.029617293556075897,0.029617293556075897,-0.01556735931678745
+direct_no_near_derivative_siiso_8,random,1,prev_speed_lag1,memory_speed,v_app(t-dt),strictly previous approach speed,1.4521521940814868,1.4521521940814868,-0.031204896607080587
+direct_no_near_derivative_siiso_8,random,2,condition_x_prev_mean,condition_memory,c_d35 * <v_app>_past,condition-dependent memory amplitude,0.0006503777000913535,0.0006503777000913535,-0.031204896607080587
+direct_no_near_derivative_siiso_8,random,3,prev_speed_slope,memory_speed,v_app(t-dt)-v_app(t-9dt),recent acceleration/relaxation proxy,-0.04063097045371799,0.04063097045371799,-0.031204896607080587
+direct_no_near_derivative_siiso_8,random,4,prev_speed_lag3,memory_speed,v_app(t-3dt),previous approach speed at lag 3,-0.48011480414896435,0.48011480414896435,-0.031204896607080587
+direct_no_near_derivative_siiso_8,random,5,exp_sqrt_l60p0,ideal_exp_sqrt,exp(-r/60)/sqrt(r),large-distance asymptotic of K1,0.6872244346034174,0.6872244346034174,-0.031204896607080587
+direct_no_near_derivative_siiso_8,random,6,condition_x_phase,condition,c_d35 * phase,condition-dependent release/window phase,-0.11590710077564748,0.11590710077564748,-0.031204896607080587
+direct_no_near_derivative_siiso_8,random,7,phase_x_prev_mean,condition_memory,phase * <v_app>_past,release/window phase modulation of memory,0.06997945056662513,0.06997945056662513,-0.031204896607080587
+direct_no_near_derivative_siiso_8,random,8,k1_l5p5_x_prev_mean,ideal_memory_interaction,K1(r/5.5) * <v_app>_past,state-dependent mobility: K1 law modulated by memory,-0.5242535888902912,0.5242535888902912,-0.031204896607080587
+direct_distance_history_only_siiso_8,random,1,approach_from_r_lag4,memory_distance,-(r(t)-r(t-4dt))/(4dt),finite-window approximation to the memory kernel driven by distance history,2.3213231049247365,2.3213231049247365,-0.03806850567875965
+direct_distance_history_only_siiso_8,random,2,condition_d35,condition,c_d35,condition flag for d35 trials,0.03656087818841941,0.03656087818841941,-0.03806850567875965
+direct_distance_history_only_siiso_8,random,3,dr_mean_speed,memory_distance,-<dr>/dt,mean distance-derived approach speed over recent window,3.4122951820448115,3.4122951820448115,-0.03806850567875965
+direct_distance_history_only_siiso_8,random,4,exp_sqrt_l9p0,ideal_exp_sqrt,exp(-r/9)/sqrt(r),large-distance asymptotic of K1,2.124029187588521,2.124029187588521,-0.03806850567875965
+direct_distance_history_only_siiso_8,random,5,condition_x_phase,condition,c_d35 * phase,condition-dependent release/window phase,-0.43330826407383477,0.43330826407383477,-0.03806850567875965
+direct_distance_history_only_siiso_8,random,6,phase,condition,phase,normalized phase inside the stable window,0.4196479259937152,0.4196479259937152,-0.03806850567875965
+direct_distance_history_only_siiso_8,random,7,approach_from_r_lag8,memory_distance,-(r(t)-r(t-8dt))/(8dt),finite-window approximation to the memory kernel driven by distance history,-4.73940303081572,4.73940303081572,-0.03806850567875965
+direct_distance_history_only_siiso_8,random,8,exp_sqrt_l5p5_x_r_lag4,ideal_memory_interaction,exp(-r/5.5)/sqrt(r) * approach_from_r_lag4,memory-kernel correction weighted by ideal capillary branch,-1.3931698328263078,1.3931698328263078,-0.03806850567875965
+residual_after_exp_sqrt_siiso_6,random,1,approach_from_r_lag1,memory_distance,-(r(t)-r(t-1dt))/(1dt),finite-window approximation to the memory kernel driven by distance history,1.0224948387194366,1.0224948387194366,-3.2307683586314706
+residual_after_exp_sqrt_siiso_6,random,2,condition_x_prev_mean,condition_memory,c_d35 * <v_app>_past,condition-dependent memory amplitude,0.21222912961448204,0.21222912961448204,-3.2307683586314706
+residual_after_exp_sqrt_siiso_6,random,3,k1_l5p5_x_prev_mean,ideal_memory_interaction,K1(r/5.5) * <v_app>_past,state-dependent mobility: K1 law modulated by memory,-7.766172831262873,7.766172831262873,-3.2307683586314706
+residual_after_exp_sqrt_siiso_6,random,4,condition_d35,condition,c_d35,condition flag for d35 trials,1.4904873074183669,1.4904873074183669,-3.2307683586314706
+residual_after_exp_sqrt_siiso_6,random,5,phase,condition,phase,normalized phase inside the stable window,-0.3240697437638237,0.3240697437638237,-3.2307683586314706
+residual_after_exp_sqrt_siiso_6,random,6,prev_speed_std,memory_speed,std(v_app)_past,unsteadiness of recent approach,0.24390300764847989,0.24390300764847989,-3.2307683586314706
+residual_after_k1_siiso_6,random,1,approach_from_r_lag1,memory_distance,-(r(t)-r(t-1dt))/(1dt),finite-window approximation to the memory kernel driven by distance history,1.023892533737231,1.023892533737231,-3.2356914555481437
+residual_after_k1_siiso_6,random,2,condition_x_prev_mean,condition_memory,c_d35 * <v_app>_past,condition-dependent memory amplitude,0.21111625177961746,0.21111625177961746,-3.2356914555481437
+residual_after_k1_siiso_6,random,3,k1_l5p5_x_prev_mean,ideal_memory_interaction,K1(r/5.5) * <v_app>_past,state-dependent mobility: K1 law modulated by memory,-7.777563378995298,7.777563378995298,-3.2356914555481437
+residual_after_k1_siiso_6,random,4,condition_d35,condition,c_d35,condition flag for d35 trials,1.4946636022758732,1.4946636022758732,-3.2356914555481437
+residual_after_k1_siiso_6,random,5,phase,condition,phase,normalized phase inside the stable window,-0.32308668350103387,0.32308668350103387,-3.2356914555481437
+residual_after_k1_siiso_6,random,6,prev_speed_std,memory_speed,std(v_app)_past,unsteadiness of recent approach,0.24517051306925397,0.24517051306925397,-3.2356914555481437
+static_siiso_4,group_holdout,1,condition_d35,condition,c_d35,condition flag for d35 trials,-1.328347257098053,1.328347257098053,1.3920068409774975
+static_siiso_4,group_holdout,2,inv_r2,static_power,1/r^2,generic short-range power-law control,1054.763863731658,1054.763863731658,1.3920068409774975
+static_siiso_4,group_holdout,3,cond_x_exp_sqrt_l4p0,ideal_exp_sqrt_condition,c_d35 * exp(-r/4)/sqrt(r),condition-modulated K1 asymptotic branch,-366.96137624645615,366.96137624645615,1.3920068409774975
+static_siiso_4,group_holdout,4,condition_x_phase,condition,c_d35 * phase,condition-dependent release/window phase,-0.28678654531583103,0.28678654531583103,1.3920068409774975
+direct_physical_siiso_6,group_holdout,1,approach_from_r_lag1,memory_distance,-(r(t)-r(t-1dt))/(1dt),finite-window approximation to the memory kernel driven by distance history,1.2098204158984809,1.2098204158984809,0.02479916560145188
+direct_physical_siiso_6,group_holdout,2,prev_speed_lag3,memory_speed,v_app(t-3dt),previous approach speed at lag 3,-0.22596472294983017,0.22596472294983017,0.02479916560145188
+direct_physical_siiso_6,group_holdout,3,prev_speed_slope,memory_speed,v_app(t-dt)-v_app(t-9dt),recent acceleration/relaxation proxy,-0.04171057750628591,0.04171057750628591,0.02479916560145188
+direct_physical_siiso_6,group_holdout,4,prev_speed_std,memory_speed,std(v_app)_past,unsteadiness of recent approach,0.0308052723713714,0.0308052723713714,0.02479916560145188
+direct_physical_siiso_6,group_holdout,5,phase_x_prev_mean,condition_memory,phase * <v_app>_past,release/window phase modulation of memory,0.03817775631416742,0.03817775631416742,0.02479916560145188
+direct_physical_siiso_6,group_holdout,6,phase,condition,phase,normalized phase inside the stable window,-0.06191230536634651,0.06191230536634651,0.02479916560145188
+direct_physical_siiso_10,group_holdout,1,approach_from_r_lag1,memory_distance,-(r(t)-r(t-1dt))/(1dt),finite-window approximation to the memory kernel driven by distance history,1.1979722938301545,1.1979722938301545,0.1369131549066913
+direct_physical_siiso_10,group_holdout,2,prev_speed_lag3,memory_speed,v_app(t-3dt),previous approach speed at lag 3,-0.23801265698022933,0.23801265698022933,0.1369131549066913
+direct_physical_siiso_10,group_holdout,3,prev_speed_slope,memory_speed,v_app(t-dt)-v_app(t-9dt),recent acceleration/relaxation proxy,-0.031957855059486354,0.031957855059486354,0.1369131549066913
+direct_physical_siiso_10,group_holdout,4,prev_speed_std,memory_speed,std(v_app)_past,unsteadiness of recent approach,0.030992402163573712,0.030992402163573712,0.1369131549066913
+direct_physical_siiso_10,group_holdout,5,phase_x_prev_mean,condition_memory,phase * <v_app>_past,release/window phase modulation of memory,0.07063095034968508,0.07063095034968508,0.1369131549066913
+direct_physical_siiso_10,group_holdout,6,phase,condition,phase,normalized phase inside the stable window,-0.1027523244283253,0.1027523244283253,0.1369131549066913
+direct_physical_siiso_10,group_holdout,7,condition_x_prev_mean,condition_memory,c_d35 * <v_app>_past,condition-dependent memory amplitude,0.019829862059141334,0.019829862059141334,0.1369131549066913
+direct_physical_siiso_10,group_holdout,8,condition_d35,condition,c_d35,condition flag for d35 trials,-0.11055781563183426,0.11055781563183426,0.1369131549066913
+direct_physical_siiso_10,group_holdout,9,exp_sqrt_l5p5_x_r_lag4,ideal_memory_interaction,exp(-r/5.5)/sqrt(r) * approach_from_r_lag4,memory-kernel correction weighted by ideal capillary branch,-0.8596775536879857,0.8596775536879857,0.1369131549066913
+direct_physical_siiso_10,group_holdout,10,cond_x_k1_l5p5,ideal_k1_condition,c_d35 * K1(r/5.5),condition-modulated K1 branch,0.43411097187319275,0.43411097187319275,0.1369131549066913
+direct_no_near_derivative_siiso_8,group_holdout,1,prev_speed_lag1,memory_speed,v_app(t-dt),strictly previous approach speed,1.5018643263282914,1.5018643263282914,0.22514029170390154
+direct_no_near_derivative_siiso_8,group_holdout,2,prev_speed_slope,memory_speed,v_app(t-dt)-v_app(t-9dt),recent acceleration/relaxation proxy,-0.05606777842868852,0.05606777842868852,0.22514029170390154
+direct_no_near_derivative_siiso_8,group_holdout,3,prev_speed_lag3,memory_speed,v_app(t-3dt),previous approach speed at lag 3,-0.5744027167129117,0.5744027167129117,0.22514029170390154
+direct_no_near_derivative_siiso_8,group_holdout,4,prev_speed_std,memory_speed,std(v_app)_past,unsteadiness of recent approach,0.054148676515536134,0.054148676515536134,0.22514029170390154
+direct_no_near_derivative_siiso_8,group_holdout,5,phase_x_prev_mean,condition_memory,phase * <v_app>_past,release/window phase modulation of memory,0.0812057338489306,0.0812057338489306,0.22514029170390154
+direct_no_near_derivative_siiso_8,group_holdout,6,phase,condition,phase,normalized phase inside the stable window,-0.12509334340751774,0.12509334340751774,0.22514029170390154
+direct_no_near_derivative_siiso_8,group_holdout,7,condition_x_prev_mean,condition_memory,c_d35 * <v_app>_past,condition-dependent memory amplitude,0.04015814465507739,0.04015814465507739,0.22514029170390154
+direct_no_near_derivative_siiso_8,group_holdout,8,condition_d35,condition,c_d35,condition flag for d35 trials,-0.18003501597000193,0.18003501597000193,0.22514029170390154
+direct_distance_history_only_siiso_8,group_holdout,1,approach_from_r_lag4,memory_distance,-(r(t)-r(t-4dt))/(4dt),finite-window approximation to the memory kernel driven by distance history,1.3662055243566757,1.3662055243566757,0.4724831015993183
+direct_distance_history_only_siiso_8,group_holdout,2,condition_d35,condition,c_d35,condition flag for d35 trials,-0.31406766831338473,0.31406766831338473,0.4724831015993183
+direct_distance_history_only_siiso_8,group_holdout,3,cond_x_k1_l4p0,ideal_k1_condition,c_d35 * K1(r/4),condition-modulated K1 branch,24.978343120741854,24.978343120741854,0.4724831015993183
+direct_distance_history_only_siiso_8,group_holdout,4,dr_mean_speed,memory_distance,-<dr>/dt,mean distance-derived approach speed over recent window,-0.4754764005638016,0.4754764005638016,0.4724831015993183
+direct_distance_history_only_siiso_8,group_holdout,5,condition_x_phase,condition,c_d35 * phase,condition-dependent release/window phase,-0.046411991905746214,0.046411991905746214,0.4724831015993183
+direct_distance_history_only_siiso_8,group_holdout,6,exp_sqrt_l12p0_x_r_lag4,ideal_memory_interaction,exp(-r/12)/sqrt(r) * approach_from_r_lag4,memory-kernel correction weighted by ideal capillary branch,1.7728223946756771,1.7728223946756771,0.4724831015993183
+direct_distance_history_only_siiso_8,group_holdout,7,k1_l4p0,ideal_k1,K1(r/4),first-principles capillary K1 distance law,-28.17277521943219,28.17277521943219,0.4724831015993183
+direct_distance_history_only_siiso_8,group_holdout,8,exp_sqrt_l60p0,ideal_exp_sqrt,exp(-r/60)/sqrt(r),large-distance asymptotic of K1,-0.34142180081475076,0.34142180081475076,0.4724831015993183
+residual_after_exp_sqrt_siiso_6,group_holdout,1,condition_x_prev_mean,condition_memory,c_d35 * <v_app>_past,condition-dependent memory amplitude,0.033758606765806,0.033758606765806,-4.220967601915275
+residual_after_exp_sqrt_siiso_6,group_holdout,2,approach_from_r_lag1,memory_distance,-(r(t)-r(t-1dt))/(1dt),finite-window approximation to the memory kernel driven by distance history,1.0723977102945168,1.0723977102945168,-4.220967601915275
+residual_after_exp_sqrt_siiso_6,group_holdout,3,prev_speed_slope,memory_speed,v_app(t-dt)-v_app(t-9dt),recent acceleration/relaxation proxy,-0.005812927639403442,0.005812927639403442,-4.220967601915275
+residual_after_exp_sqrt_siiso_6,group_holdout,4,k1_l5p5_x_prev_mean,ideal_memory_interaction,K1(r/5.5) * <v_app>_past,state-dependent mobility: K1 law modulated by memory,-8.712689640442639,8.712689640442639,-4.220967601915275
+residual_after_exp_sqrt_siiso_6,group_holdout,5,condition_d35,condition,c_d35,condition flag for d35 trials,2.567939428577926,2.567939428577926,-4.220967601915275
+residual_after_exp_sqrt_siiso_6,group_holdout,6,phase_x_prev_mean,condition_memory,phase * <v_app>_past,release/window phase modulation of memory,0.17986470859953674,0.17986470859953674,-4.220967601915275
+residual_after_k1_siiso_6,group_holdout,1,condition_x_prev_mean,condition_memory,c_d35 * <v_app>_past,condition-dependent memory amplitude,0.038111534507989875,0.038111534507989875,-3.9253282342086333
+residual_after_k1_siiso_6,group_holdout,2,approach_from_r_lag1,memory_distance,-(r(t)-r(t-1dt))/(1dt),finite-window approximation to the memory kernel driven by distance history,0.987169709654195,0.987169709654195,-3.9253282342086333
+residual_after_k1_siiso_6,group_holdout,3,k1_l5p5_x_prev_mean,ideal_memory_interaction,K1(r/5.5) * <v_app>_past,state-dependent mobility: K1 law modulated by memory,-9.375091656490646,9.375091656490646,-3.9253282342086333
+residual_after_k1_siiso_6,group_holdout,4,condition_d35,condition,c_d35,condition flag for d35 trials,2.52751391569167,2.52751391569167,-3.9253282342086333
+residual_after_k1_siiso_6,group_holdout,5,phase_x_prev_mean,condition_memory,phase * <v_app>_past,release/window phase modulation of memory,0.3727390798377047,0.3727390798377047,-3.9253282342086333
+residual_after_k1_siiso_6,group_holdout,6,phase,condition,phase,normalized phase inside the stable window,-0.5096300179855752,0.5096300179855752,-3.9253282342086333
